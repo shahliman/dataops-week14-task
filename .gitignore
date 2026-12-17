@@ -1,0 +1,11 @@
+.env
+*.pem
+*.key
+*.crt
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dirty_store_transactions.csv
+config/airflow.cfg
